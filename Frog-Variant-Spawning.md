@@ -45,7 +45,7 @@ For the vanilla ones use the vanilla variants:
 
 ***
 
-# Frog Variant Biomes:
+# Frog Variants:
 
 ## White Frogs
 <img src="https://github.com/user-attachments/assets/10e88711-3a6c-4e27-815a-f56197449f67" alt="White Frog Image" width="300" loading="lazy">
