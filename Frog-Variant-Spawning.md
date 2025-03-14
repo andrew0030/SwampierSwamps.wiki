@@ -33,6 +33,18 @@ If no matches are found inside the [swampier swamps frog tags](https://github.co
 
 ***
 
+# Getting them with a command
+In order to spawn a frog with a certain variant you simply need to specify the variant when using the `summon` command.  
+Here is an example on how a white frog can be spawned:  
+`/summon minecraft:frog ~ ~ ~ {variant:"swampier_swamps:white_variant"}`  
+For other variants (except the 3 vanilla ones) simply replace _**white**_ with the color you want.  
+For the vanilla ones use the vanilla variants:
+* `minecraft:temperate` - For the Orange Frogs
+* `minecraft:warm` - For the Light Gray Frogs
+* `minecraft:cold` - For the Green Frogs
+
+***
+
 # Frog Biomes:
 
 ## White Frogs
@@ -131,3 +143,44 @@ If no matches are found inside the [swampier swamps frog tags](https://github.co
 * End Midlands
 * Small End Islands
 * End Barrens
+
+## Blue Frogs
+<img src="https://github.com/user-attachments/assets/ceb50900-e8f3-47ea-bd37-3ad7b778430c" alt="Blue Frog Image" width="300" loading="lazy">
+
+### Vanilla Biomes:
+* Cold Ocean
+* Deep Cold Ocean
+* Frozen Ocean
+* Deep Frozen Ocean
+
+## Brown Frogs
+<img src="https://github.com/user-attachments/assets/a591f13d-ea12-4c05-91b5-d8d66ebe74a3" alt="Brown Frog Image" width="300" loading="lazy">
+
+### Vanilla Biomes:
+* Old Growth Pine Taiga
+* Old Growth Spruce Taiga
+* Taiga
+* Dripstone Caves
+
+## Green Frogs
+<img src="https://github.com/user-attachments/assets/841ef71f-d7ec-4cb4-b809-8ace0649bb6f" alt="Green Frog Image" width="300" loading="lazy">
+
+### Vanilla Biomes:
+* Forest
+* Plains
+* River
+
+## Red Frogs
+<img src="https://github.com/user-attachments/assets/2ab19441-9167-4577-8ca3-29600d83367f" alt="Red Frog Image" width="300" loading="lazy">
+
+### Vanilla Biomes:
+* Jungle
+* Sparse Jungle
+* Bamboo Jungle
+
+## Black Frogs
+<img src="https://github.com/user-attachments/assets/e98146df-37b9-42f6-85bb-0d6a08f62c85" alt="Black Frog Image" width="300" loading="lazy">
+
+### Vanilla Biomes:
+* Deep Dark
+* Dark Forest
