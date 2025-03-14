@@ -1,0 +1,23 @@
+**Wiki**
+* [Home](https://github.com/andrew0030/SwampierSwamps/wiki)
+
+**Frog Variant Spawning**
+* [Frog Variant System](https://github.com/andrew0030/SwampierSwamps/wiki/Frog-Variant-Spawning#frog-variant-system)
+* [Getting Them With a Command](https://github.com/andrew0030/SwampierSwamps/wiki/Frog-Variant-Spawning#getting-them-with-a-command)
+* [Frog Variants](https://github.com/andrew0030/SwampierSwamps/wiki/Frog-Variant-Spawning#frog-variants)
+  * [White Frogs](https://github.com/andrew0030/SwampierSwamps/wiki/Frog-Variant-Spawning#white-frogs)
+  * [Orange Frogs](https://github.com/andrew0030/SwampierSwamps/wiki/Frog-Variant-Spawning#orange-frogs)
+  * [Magenta Frogs](https://github.com/andrew0030/SwampierSwamps/wiki/Frog-Variant-Spawning#magenta-frogs)
+  * [Light Blue Frogs](https://github.com/andrew0030/SwampierSwamps/wiki/Frog-Variant-Spawning#light-blue-frogs)
+  * [Yellow Frogs](https://github.com/andrew0030/SwampierSwamps/wiki/Frog-Variant-Spawning#yellow-frogs)
+  * [Lime Frogs](https://github.com/andrew0030/SwampierSwamps/wiki/Frog-Variant-Spawning#lime-frogs)
+  * [Pink Frogs](https://github.com/andrew0030/SwampierSwamps/wiki/Frog-Variant-Spawning#pink-frogs)
+  * [Gray Frogs](https://github.com/andrew0030/SwampierSwamps/wiki/Frog-Variant-Spawning#gray-frogs)
+  * [Light Gray Frogs](https://github.com/andrew0030/SwampierSwamps/wiki/Frog-Variant-Spawning#light-gray-frogs)
+  * [Cyan Frogs](https://github.com/andrew0030/SwampierSwamps/wiki/Frog-Variant-Spawning#cyan-frogs)
+  * [Purple Frogs](https://github.com/andrew0030/SwampierSwamps/wiki/Frog-Variant-Spawning#purple-frogs)
+  * [Blue Frogs](https://github.com/andrew0030/SwampierSwamps/wiki/Frog-Variant-Spawning#blue-frogs)
+  * [Brown Frogs](https://github.com/andrew0030/SwampierSwamps/wiki/Frog-Variant-Spawning#brown-frogs)
+  * [Green Frogs](https://github.com/andrew0030/SwampierSwamps/wiki/Frog-Variant-Spawning#green-frogs)
+  * [Red Frogs](https://github.com/andrew0030/SwampierSwamps/wiki/Frog-Variant-Spawning#red-frogs)
+  * [Black Frogs](https://github.com/andrew0030/SwampierSwamps/wiki/Frog-Variant-Spawning#black-frogs)
