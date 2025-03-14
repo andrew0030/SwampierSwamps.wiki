@@ -6,7 +6,7 @@ Your guide to everything added by the Swampier Swamps Mod, a Mod that aims to ov
 ***
 
 ## 📖 Useful Information:
-* [Which biomes do frogs spawn in](TODO) (WIP)
+* [Which biomes do frogs spawn in](https://github.com/andrew0030/SwampierSwamps/wiki/Frog-Variant-Spawning)
 * [How to modify frog biomes](TODO) (WIP)
 
 ***
