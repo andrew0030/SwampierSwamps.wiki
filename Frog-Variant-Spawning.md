@@ -10,8 +10,8 @@ The variants are checked in the following order:
 1. [White](https://github.com/andrew0030/SwampierSwamps/wiki/Frog-Variant-Spawning#white-frogs)
 2. [Orange](https://github.com/andrew0030/SwampierSwamps/wiki/Frog-Variant-Spawning#orange-frogs)
 3. [Magenta](https://github.com/andrew0030/SwampierSwamps/wiki/Frog-Variant-Spawning#magenta-frogs)
-4. Light Blue
-5. Yellow
+4. [Light Blue](https://github.com/andrew0030/SwampierSwamps/wiki/Frog-Variant-Spawning#light-blue-frogs)
+5. [Yellow](https://github.com/andrew0030/SwampierSwamps/wiki/Frog-Variant-Spawning#yellow-frogs)
 6. Lime
 7. Pink
 8. Gray
@@ -52,3 +52,21 @@ If no matches are found inside the [swampier swamps frog tags](https://github.co
 ### Vanilla Biomes:
 * Mushroom Fields
 * Cherry Grove
+
+## Light Blue Frogs
+<img src="https://github.com/user-attachments/assets/2e2b22c0-85e7-4d4a-995f-7130ac584cb5" alt="Light Blue Frog Image" width="300">
+
+### Vanilla Biomes:
+* Warm Ocean
+* Ice Spikes
+
+## Yellow Frogs
+<img src="https://github.com/user-attachments/assets/5124a28c-f8ff-43cb-978c-e6654292b4bd" alt="Yellow Frog Image" width="300">
+
+### Vanilla Biomes:
+* Badlands
+* Wooded Badlands
+* Eroded Badlands
+* Savanna
+* Savanna Plateau
+* Windswept Savanna
