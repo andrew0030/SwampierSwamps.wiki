@@ -13,17 +13,17 @@ The variants are checked in the following order:
 3. [Magenta](https://github.com/andrew0030/SwampierSwamps/wiki/Frog-Variant-Spawning#magenta-frogs)
 4. [Light Blue](https://github.com/andrew0030/SwampierSwamps/wiki/Frog-Variant-Spawning#light-blue-frogs)
 5. [Yellow](https://github.com/andrew0030/SwampierSwamps/wiki/Frog-Variant-Spawning#yellow-frogs)
-6. Lime
-7. Pink
-8. Gray
-9. Light Gray
-10. Cyan
-11. Purple
-12. Blue
-13. Brown
-14. Green
-15. Red
-16. Black
+6. [Lime](https://github.com/andrew0030/SwampierSwamps/wiki/Frog-Variant-Spawning#lime-frogs)
+7. [Pink](https://github.com/andrew0030/SwampierSwamps/wiki/Frog-Variant-Spawning#pink-frogs)
+8. [Gray](https://github.com/andrew0030/SwampierSwamps/wiki/Frog-Variant-Spawning#gray-frogs)
+9. [Light Gray](https://github.com/andrew0030/SwampierSwamps/wiki/Frog-Variant-Spawning#light-gray-frogs)
+10. [Cyan](https://github.com/andrew0030/SwampierSwamps/wiki/Frog-Variant-Spawning#cyan-frogs)
+11. [Purple](https://github.com/andrew0030/SwampierSwamps/wiki/Frog-Variant-Spawning#purple-frogs)
+12. [Blue](https://github.com/andrew0030/SwampierSwamps/wiki/Frog-Variant-Spawning#blue-frogs)
+13. [Brown](https://github.com/andrew0030/SwampierSwamps/wiki/Frog-Variant-Spawning#brown-frogs)
+14. [Green](https://github.com/andrew0030/SwampierSwamps/wiki/Frog-Variant-Spawning#green-frogs)
+15. [Red](https://github.com/andrew0030/SwampierSwamps/wiki/Frog-Variant-Spawning#red-frogs)
+16. [Black](https://github.com/andrew0030/SwampierSwamps/wiki/Frog-Variant-Spawning#black-frogs)
 
 ### Default Behavior (Vanilla Minecraft)
 If no matches are found inside the [swampier swamps frog tags](https://github.com/andrew0030/SwampierSwamps/tree/main/src/main/resources/data/swampier_swamps/tags/worldgen/biome/frog_variants), the system falls back to the default configuration:
@@ -36,7 +36,7 @@ If no matches are found inside the [swampier swamps frog tags](https://github.co
 # Frog Biomes:
 
 ## White Frogs
-<img src="https://github.com/user-attachments/assets/10e88711-3a6c-4e27-815a-f56197449f67" alt="White Frog Image" width="300">
+<img src="https://github.com/user-attachments/assets/10e88711-3a6c-4e27-815a-f56197449f67" alt="White Frog Image" width="300" loading="lazy">
 
 ### Vanilla Biomes:
 * Snowy Plains
@@ -46,23 +46,32 @@ If no matches are found inside the [swampier swamps frog tags](https://github.co
 * Snowy Beach
 
 ## Orange Frogs
+<img src="https://github.com/user-attachments/assets/cde94c3e-ba1a-4ae7-a8a8-6d5f9752cc1f" alt="Orange Frog Image" width="300" loading="lazy">
+
+### Vanilla Biomes:
+* Meadow
+* Birch Forest
+* Old Growth Birch Forest
+* Swamp
+* Beach
+* Desert
 
 ## Magenta Frogs
-<img src="https://github.com/user-attachments/assets/4278a82d-3fe1-494c-a208-7f953885acf0" alt="Magenta Frog Image" width="300">
+<img src="https://github.com/user-attachments/assets/4278a82d-3fe1-494c-a208-7f953885acf0" alt="Magenta Frog Image" width="300" loading="lazy">
 
 ### Vanilla Biomes:
 * Mushroom Fields
 * Cherry Grove
 
 ## Light Blue Frogs
-<img src="https://github.com/user-attachments/assets/2e2b22c0-85e7-4d4a-995f-7130ac584cb5" alt="Light Blue Frog Image" width="300">
+<img src="https://github.com/user-attachments/assets/2e2b22c0-85e7-4d4a-995f-7130ac584cb5" alt="Light Blue Frog Image" width="300" loading="lazy">
 
 ### Vanilla Biomes:
 * Warm Ocean
 * Ice Spikes
 
 ## Yellow Frogs
-<img src="https://github.com/user-attachments/assets/5124a28c-f8ff-43cb-978c-e6654292b4bd" alt="Yellow Frog Image" width="300">
+<img src="https://github.com/user-attachments/assets/5124a28c-f8ff-43cb-978c-e6654292b4bd" alt="Yellow Frog Image" width="300" loading="lazy">
 
 ### Vanilla Biomes:
 * Badlands
@@ -71,3 +80,54 @@ If no matches are found inside the [swampier swamps frog tags](https://github.co
 * Savanna
 * Savanna Plateau
 * Windswept Savanna
+
+## Lime Frogs
+<img src="https://github.com/user-attachments/assets/bc3eb8af-d9d5-4d03-9cb9-988c60e234b7" alt="Lime Frog Image" width="300" loading="lazy">
+
+### Vanilla Biomes:
+* Mangrove Swamp
+* Lush Caves
+
+## Pink Frogs
+<img src="https://github.com/user-attachments/assets/0c67a796-37d8-4d52-b768-aeb8071304f6" alt="Pink Frog Image" width="300" loading="lazy">
+
+### Vanilla Biomes:
+* Flower Forest
+* Sunflower Plains
+
+## Gray Frogs
+<img src="https://github.com/user-attachments/assets/5670fade-1bb0-4711-98ff-2a25f5bb89fc" alt="Gray Frog Image" width="300" loading="lazy">
+
+### Vanilla Biomes:
+* windswept_gravelly_hills
+* Stony Peaks
+* Stony Shore
+* Windswept Hills
+* Windswept Forest
+
+## Light Gray Frogs
+<img src="https://github.com/user-attachments/assets/26928461-a63d-4cec-9253-adb09edee498" alt="Light Gray Frog Image" width="300" loading="lazy">
+
+### Vanilla Biomes:
+* Frozen Peaks
+* Frozen River
+* Jagged Peaks
+
+## Cyan Frogs
+<img src="https://github.com/user-attachments/assets/fcb3ccb2-bf60-4091-ae45-86d4f6cfeaed" alt="Cyan Frog Image" width="300" loading="lazy">
+
+### Vanilla Biomes:
+* Lukewarm Ocean
+* Deep Lukewarm Ocean
+* Ocean
+* Deep Ocean
+
+## Purple Frogs
+<img src="https://github.com/user-attachments/assets/1d57f708-ba7f-48c8-a468-4190698b388d" alt="Purple Frog Image" width="300" loading="lazy">
+
+### Vanilla Biomes:
+* The End
+* End Highlands
+* End Midlands
+* Small End Islands
+* End Barrens
