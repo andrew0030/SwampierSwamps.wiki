@@ -33,7 +33,7 @@ If no matches are found inside the [swampier swamps frog tags](https://github.co
 
 ***
 
-# Getting them with a command
+# Getting Them With a Command
 In order to spawn a frog with a certain variant you simply need to specify the variant when using the `summon` command.  
 Here is an example on how a white frog can be spawned:  
 `/summon minecraft:frog ~ ~ ~ {variant:"swampier_swamps:white_variant"}`  
@@ -45,7 +45,7 @@ For the vanilla ones use the vanilla variants:
 
 ***
 
-# Frog Biomes:
+# Frog Variant Biomes:
 
 ## White Frogs
 <img src="https://github.com/user-attachments/assets/10e88711-3a6c-4e27-815a-f56197449f67" alt="White Frog Image" width="300" loading="lazy">
