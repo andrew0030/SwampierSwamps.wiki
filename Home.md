@@ -1,14 +1,13 @@
 # Swampier Swamps Wiki
 
-### Welcome to the Swampier Swamps Wiki!
 ![](https://i.imgur.com/AUXP0dj.png)
 Your guide to everything added by the Swampier Swamps Mod, a Mod that aims to overhaul and improve the Swamp Biome and some of the features added in the Wild Update.
 
 ***
 
 ## 📖 Useful Information:
-* [Which Biomes Do Frogs Spawn In](TODO) (WIP)
-* [How To Modify Frog Biomes](TODO) (WIP)
+* [Which biomes do frogs spawn in](TODO) (WIP)
+* [How to modify frog biomes](TODO) (WIP)
 
 ***
 
