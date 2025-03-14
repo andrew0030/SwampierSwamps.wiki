@@ -7,9 +7,9 @@ The system checks each frog variant sequentially and assigns it to a biome if th
 
 ### Check Order
 The variants are checked in the following order:
-1. [White](ToDo)
-2. Orange
-3. Magenta
+1. [White](https://github.com/andrew0030/SwampierSwamps/wiki/Frog-Variant-Spawning#white-frogs)
+2. [Orange](https://github.com/andrew0030/SwampierSwamps/wiki/Frog-Variant-Spawning#orange-frogs)
+3. [Magenta](https://github.com/andrew0030/SwampierSwamps/wiki/Frog-Variant-Spawning#magenta-frogs)
 4. Light Blue
 5. Yellow
 6. Lime
