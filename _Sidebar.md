@@ -21,3 +21,11 @@
   * [Green Frogs](https://github.com/andrew0030/SwampierSwamps/wiki/Frog-Variants-&-Spawning#green-frogs)
   * [Red Frogs](https://github.com/andrew0030/SwampierSwamps/wiki/Frog-Variants-&-Spawning#red-frogs)
   * [Black Frogs](https://github.com/andrew0030/SwampierSwamps/wiki/Frog-Variants-&-Spawning#black-frogs)
+
+**Modifying Frog Biomes**
+* [Overview](https://github.com/andrew0030/SwampierSwamps/wiki/Modifying-Frog-Biomes#overview)
+* [Creating a Data Pack](https://github.com/andrew0030/SwampierSwamps/wiki/Modifying-Frog-Biomes#-creating-a-data-pack)
+* [Editing the Frog Biome Tags](https://github.com/andrew0030/SwampierSwamps/wiki/Modifying-Frog-Biomes#-editing-the-frog-biome-tags)
+* [Targeting Minecraft vs. Mod Biomes](https://github.com/andrew0030/SwampierSwamps/wiki/Modifying-Frog-Biomes#-targeting-minecraft-vs-mod-biomes)
+* [Installing Your Datapack](https://github.com/andrew0030/SwampierSwamps/wiki/Modifying-Frog-Biomes#-installing-your-datapack)
+* [More on Data Packs](https://github.com/andrew0030/SwampierSwamps/wiki/Modifying-Frog-Biomes#-more-on-data-packs)
