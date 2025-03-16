@@ -98,6 +98,17 @@ Now in order to add more biomes to the list you simply add them inside `values`:
 - **Modded biomes** use `modid:biome_id` (e.g., `examplemod:special_biome`).  
 - **Biome tags** use `#modid:tag_id` to include multiple biomes at once.  
 
+> ❗ **Important:** For **tags** you have to add the `#`.
+
+---
+
+## 📦 Installing Your Datapack
+
+Once you've created your datapack:
+1. Place the **zip file** inside `saves/<your-world>/datapacks/` for a specific world.
+2. Run `/reload` in-game or restart your world to apply the changes.
+3. Or, select the **zip file** when creating a new world.
+
 ---
 
 ## 📖 More on Data Packs  
