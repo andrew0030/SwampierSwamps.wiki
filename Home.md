@@ -7,7 +7,7 @@ Your guide to everything added by the Swampier Swamps Mod, a Mod that aims to ov
 
 ## 📖 Information & Guides:
 * [Frog Variants & Spawning](https://github.com/andrew0030/SwampierSwamps/wiki/Frog-Variants-&-Spawning)
-* [How to modify frog biomes](TODO) (WIP)
+* [Modifying Frog Biomes](https://github.com/andrew0030/SwampierSwamps/wiki/Modifying-Frog-Biomes)
 
 ***
 
@@ -46,6 +46,8 @@ Your guide to everything added by the Swampier Swamps Mod, a Mod that aims to ov
 #### 🦟 New Mobs:
 * **Dragonflies** – Come in various sizes and colors (size configurable).
 
+***
+
 ## 🔗 Useful Links:
 * Official Mod Pages:
   * [CurseForge (Forge)](https://www.curseforge.com/minecraft/mc-mods/swampier-swamps)
@@ -53,5 +55,3 @@ Your guide to everything added by the Swampier Swamps Mod, a Mod that aims to ov
   * [Modrinth](https://modrinth.com/mod/swampier-swamps)
 * [Bug Reports](https://github.com/andrew0030/SwampierSwamps/issues)
 * [Discord](https://discord.gg/4vBw8kM)
-
-***
