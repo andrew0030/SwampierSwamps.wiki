@@ -1,7 +1,7 @@
 **Wiki**
 * [Home](https://github.com/andrew0030/SwampierSwamps/wiki)
 
-**Frog Variant Spawning**
+**Frog Variants & Spawning**
 * [Frog Variant System](https://github.com/andrew0030/SwampierSwamps/wiki/Frog-Variant-Spawning#frog-variant-system)
 * [Getting Them With a Command](https://github.com/andrew0030/SwampierSwamps/wiki/Frog-Variant-Spawning#getting-them-with-a-command)
 * [Frog Variants](https://github.com/andrew0030/SwampierSwamps/wiki/Frog-Variant-Spawning#frog-variants)
