@@ -29,3 +29,16 @@
 * [Targeting Minecraft vs. Mod Biomes](https://github.com/andrew0030/SwampierSwamps/wiki/Modifying-Frog-Biomes#-targeting-minecraft-vs-mod-biomes)
 * [Installing Your Datapack](https://github.com/andrew0030/SwampierSwamps/wiki/Modifying-Frog-Biomes#-installing-your-datapack)
 * [More on Data Packs](https://github.com/andrew0030/SwampierSwamps/wiki/Modifying-Frog-Biomes#-more-on-data-packs)
+
+**Mod Compatibility**
+* [General Compatibility](https://github.com/andrew0030/SwampierSwamps/wiki/Mod-Compatibility#-general-compatibility)
+* [Swamp Trees and Potential Conflicts](https://github.com/andrew0030/SwampierSwamps/wiki/Mod-Compatibility#%EF%B8%8F-swamp-trees-and-potential-conflicts)
+* [Resolving Conflicts via Datapacks](https://github.com/andrew0030/SwampierSwamps/wiki/Mod-Compatibility#%EF%B8%8F-resolving-conflicts-via-datapacks)
+* [Example: Combining Swampier Swamps and Terralith Trees](https://github.com/andrew0030/SwampierSwamps/wiki/Mod-Compatibility#-example-combining-swampier-swamps-and-terralith-trees)
+  * [Finding the Swampier Swamps JSON](https://github.com/andrew0030/SwampierSwamps/wiki/Mod-Compatibility#-finding-the-swampier-swamps-json)
+  * [Understanding Vine Placement](https://github.com/andrew0030/SwampierSwamps/wiki/Mod-Compatibility#-understanding-vine-placement)
+    * [Vanilla Vine Placement](https://github.com/andrew0030/SwampierSwamps/wiki/Mod-Compatibility#-vanilla-vine-placement)
+    * [Swampier Swamps Vine Placement](https://github.com/andrew0030/SwampierSwamps/wiki/Mod-Compatibility#-swampier-swamps-vine-placement)
+  * [Locating the Terralith Tree Feature JSONs](https://github.com/andrew0030/SwampierSwamps/wiki/Mod-Compatibility#-locating-the-terralith-tree-feature-jsons)
+  * [Modifying the Terralith Tree JSONs](https://github.com/andrew0030/SwampierSwamps/wiki/Mod-Compatibility#-modifying-the-terralith-tree-jsons)
+* [Conclusion: A Universal Approach](https://github.com/andrew0030/SwampierSwamps/wiki/Mod-Compatibility#-conclusion-a-universal-approach)
