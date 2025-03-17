@@ -6,16 +6,16 @@ The only potential issue arises with swamp trees. 🌳
 ***
 
 ## ⚠️ Swamp Trees and Potential Conflicts
-Swampier Swamps introduces **swamp vines**, which are vines that can grow into water. To integrate these properly, the mod **replaces** the vanilla swamp trees with a modified version that includes swamp vines.
+Swampier Swamps introduces **swamp vines**, which are vines that can grow into water. To implement these, the mod **replaces** the vanilla swamp trees with a modified version that includes swamp vines.
 
-If another mod modifies the default swamp trees—such as changing their shape—then only one mod’s version of the trees will take effect, potentially leading to conflicts where one mod’s changes overwrite the other’s.
+If another mod modifies the default swamp trees (e.g. changing their shape) then only one mod’s version of the trees will take effect, potentially leading to conflicts where one mod’s changes overwrite the other’s.
 
 ***
 
 ## 🛠️ Resolving Conflicts via Datapacks
 Fortunately, most modern mods handle world generation in a **data-driven** way. This means that conflicts between Swampier Swamps and another mod modifying swamp trees can often be **resolved using a datapack**.
 
-By examining the world generation files of Swampier Swamps and the conflicting mod, you can create a custom datapack that merges both mods’ features—for example, allowing custom-shaped trees **with** swamp vines.
+By examining the world generation files of Swampier Swamps and the conflicting mod, you can create a custom datapack that merges both mods’ features, for example, allowing custom-shaped trees **with** swamp vines.
 
 ***
 
@@ -24,7 +24,7 @@ By examining the world generation files of Swampier Swamps and the conflicting m
 This setup will be a bit more complex than [Modifying Frog Biomes](https://github.com/andrew0030/SwampierSwamps/wiki/Modifying-Frog-Biomes). If you are unfamiliar with creating datapacks, refer to [📂 Creating a Data Pack](https://github.com/andrew0030/SwampierSwamps/wiki/Modifying-Frog-Biomes#-creating-a-data-pack) for basic instructions.
 
 ### 📁 Finding the Swampier Swamps JSON
-For this example, we will combine **Terralith trees** with **Swampier Swamps' swamp vines**. The [relevant file](https://github.com/andrew0030/SwampierSwamps/blob/main/src/main/resources/data/minecraft/worldgen/configured_feature/swamp_oak.json) in Swampier Swamps is located at:
+For this example, we will combine **Terralith trees** with **swamp vines**. The [relevant file](https://github.com/andrew0030/SwampierSwamps/blob/main/src/main/resources/data/minecraft/worldgen/configured_feature/swamp_oak.json) in Swampier Swamps is located at:
 
 ```
 data/minecraft/worldgen/configured_feature/swamp_oak.json
@@ -111,14 +111,14 @@ Replace it with:
     ],
 ```
 
-This will allow **Terralith trees** to generate **with swamp vines**, ensuring full compatibility between the two mods! 🌿✨
+This will allow **Terralith trees** to generate **with swamp vines**, ensuring full compatibility between the two mods.
 
 ***
 
-## 🌍 Conclusion: A Universal Approach
+## 💭 Closing Thoughts
 
-In this example, we used **Terralith** as a case study for adding **Swampier Swamps' swamp vines** to custom trees. However, this method is **not limited to Terralith**—you can apply the same approach to any mod that modifies swamp trees.
+In this example, we added **swamp vines** to **Terralith's** custom trees. However, this method is **not limited to Terralith**, you can apply the same approach to any mod that modifies swamp trees.
 
 The key takeaway is understanding how **tree features** are defined in a mod’s `configured_feature` JSON files and replacing the standard `minecraft:leave_vine` decorator with `swampier_swamps:leave_swamp_vine`. Once you locate the right files, the process is straightforward.
 
-Rather than following these steps exactly, use this guide as a **framework** to analyze different mods and adapt swamp vines to any custom tree generation. With some experimentation and tweaking, you can seamlessly integrate **Swampier Swamps' swamp vines** into a variety of mods.
+Rather than following these steps exactly, use this guide as a **framework** to analyze different mods and adapt **swamp vines** to any custom tree generation. With some experimentation and tweaking, you can integrate the **swamp vines** into most mods.
