@@ -21,7 +21,7 @@ By examining the world generation files of Swampier Swamps and the conflicting m
 
 ## 🔧 Example: Combining Swampier Swamps and Terralith Trees
 
-This setup will be a bit more complex than [Modifying Frog Biomes](https://github.com/andrew0030/SwampierSwamps/wiki/Modifying-Frog-Biomes). If you are unfamiliar with creating datapacks, refer to [📂 Creating a Data Pack](https://github.com/andrew0030/SwampierSwamps/wiki/Modifying-Frog-Biomes#-creating-a-data-pack) for basic instructions.
+This setup will be a bit more complex than [Modifying Frog Biomes](https://github.com/andrew0030/SwampierSwamps/wiki/Modifying-Frog-Biomes). If you are unfamiliar with creating datapacks, refer to [Creating a Data Pack](https://github.com/andrew0030/SwampierSwamps/wiki/Modifying-Frog-Biomes#-creating-a-data-pack) for basic instructions.
 
 ### 📁 Finding the Swampier Swamps JSON
 For this example, we will combine **Terralith trees** with **swamp vines**. The [relevant file](https://github.com/andrew0030/SwampierSwamps/blob/main/src/main/resources/data/minecraft/worldgen/configured_feature/swamp_oak.json) in Swampier Swamps is located at:
