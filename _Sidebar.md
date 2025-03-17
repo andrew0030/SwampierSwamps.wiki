@@ -41,4 +41,4 @@
     * [Swampier Swamps Vine Placement](https://github.com/andrew0030/SwampierSwamps/wiki/Mod-Compatibility#-swampier-swamps-vine-placement)
   * [Locating the Terralith Tree Feature JSONs](https://github.com/andrew0030/SwampierSwamps/wiki/Mod-Compatibility#-locating-the-terralith-tree-feature-jsons)
   * [Modifying the Terralith Tree JSONs](https://github.com/andrew0030/SwampierSwamps/wiki/Mod-Compatibility#-modifying-the-terralith-tree-jsons)
-* [Conclusion: A Universal Approach](https://github.com/andrew0030/SwampierSwamps/wiki/Mod-Compatibility#-conclusion-a-universal-approach)
+* [Closing Thoughts](https://github.com/andrew0030/SwampierSwamps/wiki/Mod-Compatibility#-closing-thoughts)
