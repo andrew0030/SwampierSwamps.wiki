@@ -8,6 +8,7 @@ Your guide to everything added by the Swampier Swamps Mod, a Mod that aims to ov
 ## 📖 Information & Guides:
 * [Frog Variants & Spawning](https://github.com/andrew0030/SwampierSwamps/wiki/Frog-Variants-&-Spawning)
 * [Modifying Frog Biomes](https://github.com/andrew0030/SwampierSwamps/wiki/Modifying-Frog-Biomes)
+* [Mod Compatibility](https://github.com/andrew0030/SwampierSwamps/wiki/Mod-Compatibility)
 
 ***
 
