@@ -25,7 +25,7 @@ Your guide to everything added by the Swampier Swamps Mod, a Mod that aims to ov
 * **New Lily Pads** – Big and small variants (small ones require shears to harvest).
 * **Lily Pad Growth System** – Makes lily pads renewable.
 * **Sinking Lily Pads** – Standing on them causes them to sink (timing configurable).
-* **Cattail & Swamp Vines** – Cattail grows underwater in swamps when bonemealed. Swamp Vines replace normal vines in swamps and grow into water.
+* **Cattail & Swamp Vines** – Cattail grows underwater in swamps, when bone meal is used. Swamp Vines replace normal vines in swamps and grow into water.
 * **Bald Cypress Trees** – New tree type, planted with a 2x2 oak sapling setup (configurable).
 * **Expanded Swamp Terrain** – More plants, Mud Puddles and Decaying Logs.
 
@@ -35,7 +35,7 @@ Your guide to everything added by the Swampier Swamps Mod, a Mod that aims to ov
   * Causes negative effects when walked through (configurable).
   * Explodes when hit by a burning projectile (explosion size configurable).
   * Used to craft Gas Lamps, which have adjustable brightness based on Redstone input.
-  * Can also be used to fuel furnaces for a long time.
+  * Can also be used to fuel furnaces for a longer time (duration configurable).
 * **Decaying Kelp** – Naturally spawns underwater in swamps.
   * Can also be created by submerging Kelp Blocks.
   * Harvestable for Fertile Farmland.
