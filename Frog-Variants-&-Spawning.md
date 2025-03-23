@@ -4,7 +4,7 @@ The Frog Variant System determines which frog variant spawns in a given [biome](
 It's important to note that **Swampier Swamps does not change the biomes where frogs naturally spawn**. Just like in vanilla Minecraft, frogs will only spawn in **Swamp** and **Mangrove Swamp** biomes. To obtain other frog variants, you need to **catch a tadpole and bring it to the desired biome**, where it will grow into the corresponding variant.
 
 ## How It Works
-The system checks each frog variant sequentially and assigns it to a biome if there is a match. Once a variant finds a valid biome, it is used for spawning. If multiple variants share the same biome, the one that appears first in the check order will be selected.
+The system checks each frog variant sequentially and assigns it to a biome if there is a match. Once a variant finds a valid biome, the selected variant will be used for spawning. If multiple variants share the same biome, the one that appears first in the check order will be selected.
 
 ### Check Order
 The variants are checked in the following order:
